@@ -1,0 +1,15 @@
+{
+  "name": "ejercicio03-fase3-mongodb-mvc",
+  "version": "1.0.0",
+  "description": "Servidor MVC en Node.js con Express y MongoDB",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongodb": "^6.8.0",
+    "morgan": "^1.10.0"
+  }
+}
